@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica del Pie Rafael Ruiz | Podólogo en Córdoba</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body { line-height: 1.6; color: var(--primary); background-color: var(--white); }
+
+        /* Navigation */
+        nav { background: var(--white); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--secondary); }
+        .nav-links a { text-decoration: none; color: var(--primary); margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover { color: var(--secondary); }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(52, 152, 219, 0.7)), url('https://images.unsplash.com/photo-1579154235828-0a109968b15d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 0 20px; }
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 2rem; }
+        .btn-main { background: var(--secondary); color: white; padding: 12px 30px; text-decoration: none; border-radius: 50px; font-weight: bold; transition: 0.3s; }
+        .btn-main:hover { background: #2980b9; transform: translateY(-3px); }
+
+        /* Sections */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.5rem; color: var(--primary); }
+        .section-title div { width: 60px; height: 4px; background: var(--secondary); margin: 10px auto; }
+
+        /* Info Cards */
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--light); padding: 30px; border-radius: 10px; text-align: center; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .card i { font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px; }
+
+        /* Reviews */
+        .reviews { background: var(--light); }
+        .review-card { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 5px solid var(--secondary); }
+        .stars { color: #f1c40f; margin-bottom: 10px; }
+
+        /* Contact & Map */
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .schedule { list-style: none; }
+        .schedule li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; }
+        
+        /* Mobile adjustment */
+        @media (max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2.5rem; }
+            nav { flex-direction: column; }
+            .nav-links { margin-top: 15px; }
+        }
+
+        footer { background: var(--primary); color: white; text-align: center; padding: 40px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">👣 Rafael Ruiz</div>
+        <div class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#opiniones">Opiniones</a>
+            <a href="https://www.facebook.com/ClinicaDelPieRafaelRuiz/" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Clínica del Pie Rafael Ruiz</h1>
+            <p>Podólogo profesional en Córdoba. Cuidamos de tu salud desde la base.</p>
+            <a href="tel:605660247" class="btn-main">Llamar Ahora: 605 66 02 47</a>
+        </div>
+    </section>
+
+    <section id="info">
+        <div class="info-grid">
+            <div class="card">
+                <i class="fas fa-certificate"></i>
+                <h3>Profesionalidad</h3>
+                <p>Atención personalizada con años de experiencia en podología clínica y deportiva.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-microscope"></i>
+                <h3>Higiene Total</h3>
+                <p>Local moderno con los máximos estándares de desinfección y limpieza.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-smile-beam"></i>
+                <h3>Atención Infantil</h3>
+                <p>Especialistas en los más pequeños con un trato amable y cercano.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="opiniones" class="reviews">
+        <div class="section-title">
+            <h2>Lo que dicen nuestros pacientes</h2>
+            <div></div>
+            <p>Puntuación 5.0 ⭐ en Google Business</p>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Lleve a mi chiquitilla de 4 años. Ya la he llevado varias veces y siempre muy bien y muy simpático con ella y conmigo. Es un profesional."</p>
+            <small><strong>- Invidelia</strong></small>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Excelente profesional, amable y simpático."</p>
+            <small><strong>- Marcial Del Campo</strong></small>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="contact-container">
+            <div>
+                <h2>Información de Contacto</h2>
+                <br>
+                <p><i class="fas fa-map-marker-alt"></i> Pje. Marino J. de los Ríos, 2, Noroeste, 14011 Córdoba</p>
+                <br>
+                <p><i class="fas fa-phone"></i> <strong>605 66 02 47</strong></p>
+                <br>
+                <h3>Horario de Atención</h3>
+                <ul class="schedule">
+                    <li><span>Lunes a Viernes</span> <span>9:30–13:30 | 16:30–20:30</span></li>
+                    <li><span>Sábado y Domingo</span> <span>Cerrado</span></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Ubicación</h3>
+                <div style="background:#eee; height:300px; display:flex; align-items:center; justify-content:center; border-radius:10px;">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Clinica+del+Pie+Rafael+Ruiz+Cordoba" target="_blank" style="text-decoration:none; color:var(--secondary); font-weight:bold;">
+                        <i class="fas fa-external-link-alt"></i> Ver en Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Clínica del Pie Rafael Ruiz - Córdoba. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
